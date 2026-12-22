@@ -39,20 +39,25 @@ export default function HomePage() {
           toward everything around it since: the models, the hardware they run on, and whether we can trust them.
         </p>
         <p className="mt-4">
-          At UCLA I&apos;m an Associate Analyst at Bruin Ventures, the university&apos;s premier venture capital and
-          startup club, where I help source clients, work on deals, and learn the startup cycle from the inside.
-          I&apos;m also part of CruX. I previously:
+          At UCLA I&apos;m part of Bruin Ventures, CruX, and Bruin AI Safety. I previously:
         </p>
         <ul className="mt-4 list-disc space-y-3 pl-6">
+          <li>
+            Placed second in Computational Biology and Bioinformatics at the International Science and Engineering
+            Fair (ISEF) for{' '}
+            <a href="https://www.researchsquare.com/article/rs-6950845/v1" target="_blank" rel="noopener noreferrer">
+              research on olfactory receptors in cancer
+            </a>
+            .
+          </li>
           <li>
             Founded Project Catalyst, a STEM education nonprofit, in high school. It has reached 10,000+ students
             across three continents with hands-on engineering and biotech curricula.
           </li>
           <li>
             Won 11 hackathon prizes for everything from voice agents to self-improving ML agents (see{' '}
-            <Link href="/projects">projects</Link>)
+            <Link href="/projects">projects</Link>).
           </li>
-          <li>Reached the Gold Division of the USA Computing Olympiad</li>
         </ul>
         <p className="mt-4">
           I think biology is becoming an engineering discipline, and machine learning is a big part of why. I want to
