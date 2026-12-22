@@ -12,12 +12,12 @@ export default function HomePage() {
       <h1 className="text-4xl font-medium tracking-tight">{site.name}</h1>
 
       <p className="mt-10">
-        I&apos;m studying Computer Science and Bioinformatics at UCLA. I like building where biology, machine
-        learning, and hardware meet.
+        I&apos;m studying Computer Science and Bioinformatics at UCLA. I like building at the intersection of
+        biology/healthcare, machine learning, and hardware.
       </p>
       <p className="mt-4">
-        I&apos;m currently focused on two questions: how to get machine learning to do real science, and how to tell
-        when we can trust it. On the second, I&apos;m looking to join more AI safety research labs.
+        I&apos;m currently focused on optimizing frontier models to do real scientific tasks while pushing towards
+        safer, more aligned AI systems.
       </p>
       <p className="mt-4">
         I have <Link href="/experience">experience</Link> across varied areas, including machine learning for
