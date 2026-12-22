@@ -43,8 +43,8 @@ export type ExperienceNode = {
 
 export const experience: ExperienceNode[] = [
   {
-    id: 'building',
-    label: 'Building',
+    id: 'professional',
+    label: 'Professional',
     x: 0.5,
     y: 0.14,
     roles: [
@@ -159,8 +159,8 @@ export const experience: ExperienceNode[] = [
 
 // Edges between experience nodes (by id).
 export const experienceEdges: [string, string][] = [
-  ['building', 'research'],
-  ['building', 'safety'],
+  ['professional', 'research'],
+  ['professional', 'safety'],
   ['research', 'safety'],
 ]
 
